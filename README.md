@@ -524,6 +524,8 @@ Your site: `http://your-server-address/login/`
 
 20. Open your site in your browser. Log in with a name, then log out.
 
+https://mya.cis251296.projects.jetstream-cloud.org/login/
+
 Commit: `Part 7: build and deploy`
 
 ---
