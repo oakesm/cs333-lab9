@@ -1,18 +1,14 @@
 import "./App.css";
-
+import Login from "./Login.jsx";
 const isLoggedIn = false;
+
+//function to check if logged in. if logged in shows hello if not gives form to log in. 
 
 function renderCondition() {
   if (isLoggedIn === true) {
     return <h1>Hello</h1>;
   } else {
-    return (
-      <form className="form">
-        <input type="text" placeholder="Username" />
-        <input type="password" placeholder="Password" />
-        <button type="submit">Login</button>
-      </form>
-    );
+    return <Login />;
   }
 }
 

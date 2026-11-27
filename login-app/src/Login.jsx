@@ -1,0 +1,13 @@
+import Input from "./Input.jsx";
+// function to get the login form that is then sent to App
+function Login() {
+  return (
+    <form className="form">
+      <Input type="text" placeholder="Username" />
+      <Input type="password" placeholder="Password" />
+      <button type="submit">Login</button>
+    </form>
+  );
+}
+
+export default Login;

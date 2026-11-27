@@ -149,6 +149,8 @@ The page should look the same.
 
 Question 3: `App` uses `Login`, and `Login` uses `Input`. What props does each `Input` get? Where in the page does each one end up?
 
+Input is used in Login for username and password. The type for username is text and for password is password.
+
 Commit: `Part 3: Login and Input components`
 
 ---
