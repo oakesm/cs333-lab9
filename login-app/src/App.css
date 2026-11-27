@@ -25,3 +25,27 @@
 .error {
   color: crimson;
 }
+body {
+  background-color: rgb(190, 193, 255);
+  font-family: Arial, sans-serif;
+}
+
+.form {
+  background-color: rgb(197, 255, 249);
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.form button,
+.App button {
+  background-color: rgb(34, 244, 223);
+  color: white;
+  border: none;
+  border-radius: 4px;
+}
+
+.form button:hover,
+.App button:hover {
+  background-color: rgba(102, 6, 7);
+}

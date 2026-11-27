@@ -8,16 +8,22 @@ import Login from "./Login.jsx";
 const hour = new Date().getHours();
 console.log("The hour is", hour);
 
+// the main function that draws the page. Uses useState to keep track of the user data
 function App() {
   // isLoggedIn starts out false. setIsLoggedIn changes it and redraws the page.
   const [isLoggedIn, setIsLoggedIn] = useState(false);
+  const [username, setUsername] = useState("");
   console.log("App drew the page, isLoggedIn is", isLoggedIn);
+  console.log("username is ", username);
 
-  function handleLogin() {
+  // function to update the username to the name from login and sets isLoggedIn to true
+  function handleLogin(name) {
     console.log("Login clicked");
+    setUsername(name);
     setIsLoggedIn(true);
   }
 
+  // function to log out and set isLoggedIn to false
   function handleLogout() {
     console.log("Log out clicked");
     setIsLoggedIn(false);
@@ -27,7 +33,7 @@ function App() {
     <div className="App">
       {isLoggedIn ? (
         <div>
-          <h1>Hello</h1>
+          <h1>Hello, {username}!</h1>
           <button onClick={handleLogout}>Log out</button>
         </div>
       ) : (
