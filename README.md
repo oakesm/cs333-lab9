@@ -175,6 +175,8 @@ The page should look the same. TODO: flip `isLoggedIn` to `true` and back to `fa
 
 Question 4: read `{isLoggedIn ? <h1>Hello</h1> : <Login />}` out loud in plain English. What does it say?
 
+Asks if logged in. If logged in shows hello, if not logged in gives option to login
+
 10. `&&`. Sometimes you want to show something or nothing at all. Above `function App() {` (not inside it), add:
 
 ```jsx
@@ -191,6 +193,8 @@ and under the `{isLoggedIn ? ... }` line, add:
 TODO: look at the hour in the Console. Change `17` to a number that makes the message show up now, then one that makes it go away.
 
 Question 5: when does the `<p>` show up, and when does nothing show up? Why is `&&` handier than a ternary here?
+
+It shows up if the hour is later or equal to whatever hour it is. In this instant it is 12:45pm and when I changed it to 11 it showed the message. It shows nothing if it is before the hour. '&&' is handier because it is simpler to write and there does not have to be an else branch. 
 
 Commit: `Part 4: ternary and &&`
 
