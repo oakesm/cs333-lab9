@@ -53,6 +53,8 @@ Your page should show Hello and a form with Username, Password and a Login butto
 
 Question 1: type anything in the boxes and click Login. What happens to the page and to what you typed? (Look at the address bar too.)
 
+It disappears and does not save. 
+
 Commit: `Part 1: login app`
 
 ---
