@@ -95,6 +95,8 @@ Save. You should see only the form.
 
 Question 2: what did you see with `true`? With `false`? Why does `renderCondition()` need curly braces around it in `App`?
 
+With true it shows "Hello" and with false just the form is shown. renderCondition() needs curly braces around it because it is a jsx file. 
+
 Commit: `Part 2: if/else`
 
 ---
